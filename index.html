@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DanTech Neon Music Player</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="player">
+    <div class="brand">DanTech Music</div>
+
+    <audio id="audio" preload="metadata"></audio>
+
+    <div class="now-playing">
+      <span id="track-title">Select a song</span>
+    </div>
+
+    <div class="controls">
+      <button id="prev">⏮</button>
+      <button id="play">▶</button>
+      <button id="next">⏭</button>
+      <button id="shuffle">🔀</button>
+      <button id="repeat">🔁</button>
+    </div>
+
+    <input type="range" id="progress" value="0" min="0" max="100" />
+
+    <div class="volume-control">
+      <input type="range" id="volume" value="100" min="0" max="100" />
+    </div>
+
+    <div class="playlist">
+      <h3>Playlist</h3>
+      <ul id="playlist-list">
+        <!-- Songs will be dynamically added here -->
+      </ul>
+    </div>
+
+    <div class="add-song">
+      <input type="file" id="file-input" accept="audio/*" multiple />
+      <input type="text" id="stream-url" placeholder="Add streaming URL" />
+      <button id="add-song-btn">Add Song</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
